@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the associated paper when using these replication materials."
+title: "Replication materials for Geodesic Synthetic Control: Augmentation and Difference-in-Differences"
+type: software
+authors:
+  - family-names: Kurisu
+    given-names: Daisuke
+  - family-names: Zhou
+    given-names: Yidong
+  - family-names: Otsu
+    given-names: Taisuke
+  - family-names: Müller
+    given-names: Hans-Georg
+repository-code: "https://github.com/yidongzhou/gsdid"
+url: "https://github.com/yidongzhou/gsdid"
+version: 0.1.0
+date-released: 2026-12-01
+keywords:
+  - causal inference
+  - synthetic control
+  - difference-in-differences
+  - random objects
+  - geodesic transport

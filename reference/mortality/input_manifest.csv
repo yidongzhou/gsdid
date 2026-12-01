@@ -1,0 +1,41 @@
+sex,country,path,md5,header,first_year,last_year,n_years,n_rows
+Female,RUS,lt_female/fltper_1x1/RUS.fltper_1x1.txt,8cc2b8836edc17149396d506243a2517,"Russia, Life tables (period 1x1), Females	Last modified: 26 Sep 2017;  Methods Protocol: v6 (2017)",1959,2014,56,6216
+Female,AUT,lt_female/fltper_1x1/AUT.fltper_1x1.txt,390fd126dacffa6c4a7b271b252777ec,"Austria, Life tables (period 1x1), Females	Last modified: 30 Mar 2021;  Methods Protocol: v6 (2017)",1947,2019,73,8103
+Female,BEL,lt_female/fltper_1x1/BEL.fltper_1x1.txt,0428eba4eddf05e4ce08a00e7e7c4942,"Belgium, Life tables (period 1x1), Females	Last modified: 14 Nov 2023;  Methods Protocol: v6 (2017)",1841,2022,182,20202
+Female,CHE,lt_female/fltper_1x1/CHE.fltper_1x1.txt,f977a8cbd1da56e467e470e838dad2b4,"Switzerland, Life tables (period 1x1), Females	Last modified: 09 Aug 2023;  Methods Protocol: v6 (2017)",1876,2022,147,16317
+Female,DNK,lt_female/fltper_1x1/DNK.fltper_1x1.txt,0c2c88c761a8922ccdb2137a58eccc2f,"Denmark, Life tables (period 1x1), Females	Last modified: 24 Feb 2024;  Methods Protocol: v6 (2017)",1835,2023,189,20979
+Female,ESP,lt_female/fltper_1x1/ESP.fltper_1x1.txt,9405fbcf204135c94abbb2e0dfadd5fe,"Spain, Life tables (period 1x1), Females	Last modified: 18 Sep 2023;  Methods Protocol: v6 (2017)",1908,2021,114,12654
+Female,FIN,lt_female/fltper_1x1/FIN.fltper_1x1.txt,51c03b52a8f02b8bdc9c479268f7e2ef,"Finland, Life tables (period 1x1), Females	Last modified: 20 Jun 2024;  Methods Protocol: v6 (2017)",1878,2023,146,16206
+Female,FRATNP,lt_female/fltper_1x1/FRATNP.fltper_1x1.txt,b68ce3d284b0bc11d6b829b9e8d17011,"France, Total Population, Life tables (period 1x1), Females	Last modified: 23 Aug 2024;  Methods Protocol: v6 (2017)",1816,2022,207,22977
+Female,GBR_NP,lt_female/fltper_1x1/GBR_NP.fltper_1x1.txt,5fc587cac4cef5aa0ca1cf76e74c2446,"United Kingdom, Life tables (period 1x1), Females	Last modified: 28 Nov 2023;  Methods Protocol: v6 (2017)",1922,2021,100,11100
+Female,IRL,lt_female/fltper_1x1/IRL.fltper_1x1.txt,8206791d3c0a23b52af799f9b8cb8a24,"Ireland, Life tables (period 1x1), Females	Last modified: 12 Jun 2022;  Methods Protocol: v6 (2017)",1950,2020,71,7881
+Female,ISL,lt_female/fltper_1x1/ISL.fltper_1x1.txt,c17332fa4f4e6306db8fdb790c4a25ef,"Iceland, Life tables (period 1x1), Females	Last modified: 24 Apr 2024;  Methods Protocol: v6 (2017)",1838,2022,185,20535
+Female,ITA,lt_female/fltper_1x1/ITA.fltper_1x1.txt,bbc2ce0aa359502bee51d1fcef6536d9,"Italy , Life tables (period 1x1), Females	Last modified: 09 May 2024;  Methods Protocol: v6 (2017)",1872,2021,150,16650
+Female,LUX,lt_female/fltper_1x1/LUX.fltper_1x1.txt,ab5b103c7ded82040b27b6fa893a3de6,"Luxembourg, Life tables (period 1x1), Females	Last modified: 09 Aug 2023;  Methods Protocol: v6 (2017)",1960,2022,63,6993
+Female,NLD,lt_female/fltper_1x1/NLD.fltper_1x1.txt,717d7fbe13fcb7f79bddfa6683e9294b,"Netherlands, Life tables (period 1x1), Females	Last modified: 06 Oct 2023;  Methods Protocol: v6 (2017)",1850,2021,172,19092
+Female,NOR,lt_female/fltper_1x1/NOR.fltper_1x1.txt,db5e4fc2ca951e53f96bd832556d3496,"Norway, Life tables (period 1x1), Females	Last modified: 01 Aug 2024;  Methods Protocol: v6 (2017)",1846,2023,178,19758
+Female,PRT,lt_female/fltper_1x1/PRT.fltper_1x1.txt,0bb4139f8058e39d0167a9fddd1c1b56,"Portugal, Life tables (period 1x1), Females	Last modified: 14 Nov 2023;  Methods Protocol: v6 (2017)",1940,2022,83,9213
+Female,SWE,lt_female/fltper_1x1/SWE.fltper_1x1.txt,94cc2346fff10a5021e4aca94b09958e,"Sweden, Life tables (period 1x1), Females	Last modified: 23 May 2024;  Methods Protocol: v6 (2017)",1751,2023,273,30303
+Male,RUS,lt_male/mltper_1x1/RUS.mltper_1x1.txt,2902584dcb5513ca3b97dcb6000255a0,"Russia, Life tables (period 1x1), Males	Last modified: 26 Sep 2017;  Methods Protocol: v6 (2017)",1959,2014,56,6216
+Male,AUT,lt_male/mltper_1x1/AUT.mltper_1x1.txt,a27937d42337465faeaea415b2e8f115,"Austria, Life tables (period 1x1), Males	Last modified: 30 Mar 2021;  Methods Protocol: v6 (2017)",1947,2019,73,8103
+Male,BEL,lt_male/mltper_1x1/BEL.mltper_1x1.txt,6bb5b1cc1d4b025d3ce4f0449e1824c6,"Belgium, Life tables (period 1x1), Males	Last modified: 14 Nov 2023;  Methods Protocol: v6 (2017)",1841,2022,182,20202
+Male,CHE,lt_male/mltper_1x1/CHE.mltper_1x1.txt,08cb40cb28925cabffe099908536fc77,"Switzerland, Life tables (period 1x1), Males	Last modified: 09 Aug 2023;  Methods Protocol: v6 (2017)",1876,2022,147,16317
+Male,DNK,lt_male/mltper_1x1/DNK.mltper_1x1.txt,f532286e3d9874b7749fb771ce850e56,"Denmark, Life tables (period 1x1), Males	Last modified: 24 Feb 2024;  Methods Protocol: v6 (2017)",1835,2023,189,20979
+Male,ESP,lt_male/mltper_1x1/ESP.mltper_1x1.txt,08239298ab0acaa4bfa8ddb614078acf,"Spain, Life tables (period 1x1), Males	Last modified: 18 Sep 2023;  Methods Protocol: v6 (2017)",1908,2021,114,12654
+Male,FIN,lt_male/mltper_1x1/FIN.mltper_1x1.txt,a93834e4d54fb0b13ccec482b180bca3,"Finland, Life tables (period 1x1), Males	Last modified: 20 Jun 2024;  Methods Protocol: v6 (2017)",1878,2023,146,16206
+Male,FRATNP,lt_male/mltper_1x1/FRATNP.mltper_1x1.txt,7d835db48798dc5a3ef8c7f984aed685,"France, Total Population, Life tables (period 1x1), Males	Last modified: 23 Aug 2024;  Methods Protocol: v6 (2017)",1816,2022,207,22977
+Male,GBR_NP,lt_male/mltper_1x1/GBR_NP.mltper_1x1.txt,cc4c2cc50e092b3666636202a69920ca,"United Kingdom, Life tables (period 1x1), Males	Last modified: 28 Nov 2023;  Methods Protocol: v6 (2017)",1922,2021,100,11100
+Male,IRL,lt_male/mltper_1x1/IRL.mltper_1x1.txt,fa07a14f62def1007821a66e060f4579,"Ireland, Life tables (period 1x1), Males	Last modified: 12 Jun 2022;  Methods Protocol: v6 (2017)",1950,2020,71,7881
+Male,ISL,lt_male/mltper_1x1/ISL.mltper_1x1.txt,2aba786b6f161a011c68c4899928e438,"Iceland, Life tables (period 1x1), Males	Last modified: 24 Apr 2024;  Methods Protocol: v6 (2017)",1838,2022,185,20535
+Male,ITA,lt_male/mltper_1x1/ITA.mltper_1x1.txt,52cf08666accd62641f38b3b3eab8460,"Italy , Life tables (period 1x1), Males	Last modified: 09 May 2024;  Methods Protocol: v6 (2017)",1872,2021,150,16650
+Male,LUX,lt_male/mltper_1x1/LUX.mltper_1x1.txt,5411e0a545a9a051c705c6c3bcf2c5eb,"Luxembourg, Life tables (period 1x1), Males	Last modified: 09 Aug 2023;  Methods Protocol: v6 (2017)",1960,2022,63,6993
+Male,NLD,lt_male/mltper_1x1/NLD.mltper_1x1.txt,2842cc08c176b8a5c6e20596afdc0f8f,"Netherlands, Life tables (period 1x1), Males	Last modified: 06 Oct 2023;  Methods Protocol: v6 (2017)",1850,2021,172,19092
+Male,NOR,lt_male/mltper_1x1/NOR.mltper_1x1.txt,3bcf8e50b08d7c1a9596e2f0ce4fcd2b,"Norway, Life tables (period 1x1), Males	Last modified: 01 Aug 2024;  Methods Protocol: v6 (2017)",1846,2023,178,19758
+Male,PRT,lt_male/mltper_1x1/PRT.mltper_1x1.txt,9c69d3df7d3eddf62a36083caad931a5,"Portugal, Life tables (period 1x1), Males	Last modified: 14 Nov 2023;  Methods Protocol: v6 (2017)",1940,2022,83,9213
+Male,SWE,lt_male/mltper_1x1/SWE.mltper_1x1.txt,6a44a0c04e9e7907e9b164d6855a6e1b,"Sweden, Life tables (period 1x1), Males	Last modified: 23 May 2024;  Methods Protocol: v6 (2017)",1751,2023,273,30303
+Female,GRC,lt_female/fltper_1x1/GRC.fltper_1x1.txt,49b94e19721041a539d2d7fcb522f39e,"Greece, Life tables (period 1x1), Females	Last modified: 08 Nov 2021;  Methods Protocol: v6 (2017)",1981,2019,39,4329
+Female,SVN,lt_female/fltper_1x1/SVN.fltper_1x1.txt,881e50536c3b2fa0f8b599517684d95d,"Slovenia, Life tables (period 1x1), Females	Last modified: 01 Nov 2021;  Methods Protocol: v6 (2017)",1983,2019,37,4107
+Female,DEUTW,lt_female/fltper_1x1/DEUTW.fltper_1x1.txt,69b6d36b23e9e252c7410d7ae04ba31f,"West Germany, Life tables (period 1x1), Females	Last modified: 03 Jun 2022;  Methods Protocol: v6 (2017)",1956,2020,65,7215
+Male,GRC,lt_male/mltper_1x1/GRC.mltper_1x1.txt,2f6e6601f1d368b494aa79a652e26a0e,"Greece, Life tables (period 1x1), Males	Last modified: 08 Nov 2021;  Methods Protocol: v6 (2017)",1981,2019,39,4329
+Male,SVN,lt_male/mltper_1x1/SVN.mltper_1x1.txt,33cce8d6966698bfef5c6c465f3c4d86,"Slovenia, Life tables (period 1x1), Males	Last modified: 01 Nov 2021;  Methods Protocol: v6 (2017)",1983,2019,37,4107
+Male,DEUTW,lt_male/mltper_1x1/DEUTW.mltper_1x1.txt,02dd2c77733653c219a297886acdebc9,"West Germany, Life tables (period 1x1), Males	Last modified: 03 Jun 2022;  Methods Protocol: v6 (2017)",1956,2020,65,7215
